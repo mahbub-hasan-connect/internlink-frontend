@@ -76,7 +76,7 @@ function JobListingsPage() {
 
     postings.forEach((posting) => {
       axiosClient
-        .get(`/MatchControllerMTC1/${user.userId}/${posting.id}`)
+        .get(`/MatchControllerMTC1/${posting.id}`)
         .then((response) => {
           setMatches((prev) => ({ ...prev, [posting.id]: response.data }));
         })

@@ -4,7 +4,8 @@ import axiosClient from '../api/axiosClient';
 import { useAuth } from '../auth/AuthContext';
 import { getUserFromToken } from '../auth/jwt';
 
-// Student and recruiter users can select their role from the dropdown
+// Users choose Student or Recruiter. Admin is intentionally not offered:
+// the backend rejects Admin self-registration, admins are created in the database.
 function RegisterPage() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -95,7 +96,6 @@ function RegisterPage() {
           >
             <option value="0">Student</option>
             <option value="1">Recruiter</option>
-            <option value="2">Admin</option>
           </select>
 
           <button type="submit" style={styles.button} disabled={loading}>

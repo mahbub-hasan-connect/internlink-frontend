@@ -60,7 +60,7 @@ function StudentDashboardPage() {
         const withMatch = await Promise.all(
           postings.map((posting) =>
             axiosClient
-              .get(`/MatchControllerMTC1/${user.userId}/${posting.id}`)
+              .get(`/MatchControllerMTC1/${posting.id}`)
               .then((res) => ({ ...posting, matchPercentage: res.data.matchPercentage }))
               .catch(() => ({ ...posting, matchPercentage: null }))
           )
