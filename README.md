@@ -1,6 +1,6 @@
 # InternLink — Frontend
 
-InternLink is a full-stack internship-matching platform that connects students with recruiters through automated resume/profile data, a real-time application tracker, and an AI-driven skill-match score. This repository contains the React frontend.
+InternLink is a full-stack internship-matching platform that connects students with recruiters through student profiles, an application status tracker, and a skill-match score. This repository contains the React frontend.
 
 **Backend repo:** [internlink-backend](https://github.com/mahbub-hasan-connect/internlink-backend)
 
@@ -10,9 +10,9 @@ InternLink is a full-stack internship-matching platform that connects students w
 - Student, Recruiter, and Admin dashboards, each with role-specific views and navigation
 - Role-based route protection (students, recruiters, and admins only see what they're authorized for)
 - Student profile creation/editing (skills, resume details)
-- Recruiter job posting management and applicant review, with live AI match-score ranking
-- Real-time application status tracking (Applied → Shortlisted → Interview → Offered / Hired / Rejected)
-- In-app notifications
+- Recruiter job posting management and applicant review, with applicants ranked by skill-match score (rule-based skill overlap, not machine learning)
+- Application status tracking (Applied → Shortlisted → Interview → Offered / Hired / Rejected)
+- In-app notifications (loaded when the page is opened, not pushed in real time)
 - Sticky navigation bar showing the logged-in user's name and role
 
 ## Tech Stack

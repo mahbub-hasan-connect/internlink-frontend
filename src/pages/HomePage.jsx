@@ -76,7 +76,7 @@ const HiredIcon = (props) => (
 const HERO_STEPS = [
   { Icon: PostedIcon, label: 'Internship Posted' },
   { Icon: AppliedIcon, label: 'Application Sent' },
-  { Icon: MatchIcon, label: 'AI Match Score', active: true },
+  { Icon: MatchIcon, label: 'Skill Match Score', active: true },
   { Icon: InterviewIcon, label: 'Interview' },
   { Icon: HiredIcon, label: 'Hired' },
 ];
@@ -153,9 +153,9 @@ function HomePage() {
           </h1>
 
           <p style={styles.heroText}>
-            InternLink connects students with recruiters through automated
-            resume parsing, a real-time application tracker, and an AI
-            Match score — all in one place.
+            InternLink connects students with recruiters through student
+            profiles, an application status tracker, and a skill match
+            score — all in one place.
           </p>
 
           {/* Primary CTAs — the two things every visitor comes here to do:
@@ -169,13 +169,11 @@ function HomePage() {
             </Link>
           </div>
 
-          <p style={styles.trustLine}>Trusted by students and companies across the world</p>
-
           <p style={styles.statLine}>
             <span style={styles.statDot} />
             {listingCount !== null
               ? `${listingCount}+ live listings right now`
-              : 'Live listings updating in real time'}
+              : 'Browse current internship listings'}
           </p>
         </div>
 
@@ -230,7 +228,7 @@ function HomePage() {
           {/* Floating "AI Match Score" card — label, big percentage, and a
               filled progress bar — connected to the row above by the curve. */}
           <div style={styles.matchCard}>
-            <span style={styles.matchCardLabel}>AI Match Score</span>
+            <span style={styles.matchCardLabel}>Skill Match Score</span>
             <span style={styles.matchCardValue}>92%</span>
             <div style={styles.matchCardTrack}>
               <div style={styles.matchCardFill} />
@@ -284,9 +282,9 @@ function HomePage() {
           <div style={styles.featureItem}>
             <span style={styles.featureIcon}>⚡</span>
             <div>
-              <p style={styles.featureItemTitle}>Smart Skill Matcher</p>
+              <p style={styles.featureItemTitle}>Skill Matcher</p>
               <p style={styles.featureItemText}>
-                Smart matching compares your skills to each job post and shows
+                It compares your listed skills to each job post's required skills and shows
                 a clear match percentage before you apply.
               </p>
             </div>
@@ -601,13 +599,6 @@ const styles = {
     fontSize: '18px',
     fontWeight: '700',
     textDecoration: 'none',
-  },
-
-  trustLine: {
-    fontSize: '18px',
-    color: '#78716C',
-    fontWeight: '600',
-    margin: '0 0 10px',
   },
 
   statLine: {

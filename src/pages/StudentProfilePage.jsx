@@ -79,7 +79,7 @@ function StudentProfilePage() {
               {hasProfile ? 'Edit My Profile' : 'Create My Profile'}
             </h2>
             <p style={styles.helperText}>
-              Your GPA and tech stack are what the AI Skill-Match Engine compares
+              Your tech stack is what the skill matcher compares
               against each job posting's required skills.
             </p>
 

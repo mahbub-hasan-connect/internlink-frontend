@@ -85,7 +85,7 @@ function RecruiterApplicantsPage() {
 
         <h2 style={styles.sectionTitle}>Applicants</h2>
         <p style={styles.helperText}>
-          Sorted by AI match score — highest match first.
+          Sorted by skill match score — highest match first.
         </p>
 
         {loading && <p style={styles.loadingText}>Loading...</p>}
